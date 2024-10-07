@@ -9,25 +9,25 @@
 :::Les livres existent depuis au moins 5000 ans sous forme de [https://thumbs.dreamstime.com/z/tablette-en-pierre-avec-l-inscription-2915580.jpg 
 tablettes] de pierre, feuilles, etc.
 Actuellement différents types de livres existent : 
-*'''''les romans'''''
-**policers
-**d'amour
-**psychologiques
-* '''''Les BD'''''
-**comics
-**science-fiction
-**manga
-* '''''Les poésies'''''
-**[https://www.cnrtl.fr/definition/sonnet#:~:text=masc.-,SONNET%2C%20subst.,ou%20crois%C3%A9es%20(sonnet%20fran%C3%A7ais). sonnet]
-**[https://www.larousse.fr/dictionnaires/francais/chanson/14627#:~:text=Po%C3%A8me%20%C3%A0%20chanter%20compos%C3%A9%20de,par%20un%20leitmotiv%2C%20le%20refrain.&text=2. chanson]
-**[https://dictionnaire.lerobert.com/definition/slam slam]
-====Il y en a pleins d'autres bien évidemment.====
+===''les romans''===
+*policers
+*d'amour
+*psychologiques
 
+===''Les BD''===
+*comics
+*science-fiction
+*manga
+===''Les poésies''===
+*[https://www.cnrtl.fr/definition/sonnet#:~:text=masc.-,SONNET%2C%20subst.,ou%20crois%C3%A9es%20(sonnet%20fran%C3%A7ais). sonnet]
+*[https://www.larousse.fr/dictionnaires/francais/chanson/14627#:~:text=Po%C3%A8me%20%C3%A0%20chanter%20compos%C3%A9%20de,par%20un%20leitmotiv%2C%20le%20refrain.&text=2. chanson]
+*[https://dictionnaire.lerobert.com/definition/slam slam]
+'''Il y en a pleins d'autres bien évidemment.'''
 '''10 Exemples de livres :'''
 <!-- Name 10 Books-->
 # L'outsider, Stephen KING.
 # La chronique des Bridgerton, Julia Quinn.
-#La nuit où les étoiles se sont éteintes, Nine GORMANE. <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.babelio.com%2Flivres%2FGorman-La-nuit-ou-les-etoiles-se-sont-eteintes%2F1308859&psig=AOvVaw3fRVBYNiqGq7OujBcgY6Ck&ust=1728377428760000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMiupOfx-4gDFQAAAAAdAAAAABAJ">
+#La nuit où les étoiles se sont éteintes, Nine GORMANE.
 #l'étranger, Albert CAMUS.
 #La délicatesse, david foenkinos.
 #[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.fayard.fr%2Flivre%2Flenvol-collector-9782213726564%2F&psig=AOvVaw1Rwh7E9EVARyOEENM9lYsj&ust=1728377249772000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDcrJLx-4gDFQAAAAAdAAAAABAE L'envol, Aurélie Valognes.]
