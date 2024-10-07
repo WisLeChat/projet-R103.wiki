@@ -1,1 +1,9 @@
-les livre sont un moyen pour les auteur d'esprit 
+livre
+def : texte imprimé reproduit dans un certain nombre d'exemplaires
+
+
+
+
+
+source : https://dictionnaire.lerobert.com/definition/livre
+         
