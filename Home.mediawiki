@@ -1,6 +1,8 @@
 ='''livres'''=
 ----
 
+
+
 [https://dictionnaire.lerobert.com/definition/livre définition]: un livre est un texte imprimé reproduit dans un certain nombre d'exemplaires, avec un nombre assez grand de pages.
 
 <br/>
@@ -28,14 +30,12 @@ Actuellement différents types de livres existent :
 #La nuit où les étoiles se sont éteintes, Nine GORMANE.
 #l'étranger, Albert CAMUS.
 #La délicatesse, david foenkinos.
-#L'envol, Aurélie Valognes.
+#[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.fayard.fr%2Flivre%2Flenvol-collector-9782213726564%2F&psig=AOvVaw1Rwh7E9EVARyOEENM9lYsj&ust=1728377249772000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDcrJLx-4gDFQAAAAAdAAAAABAE L'envol, Aurélie Valognes.]
 #If he had been with me, Laura Nowlin.
 #Le journal d'un condamné à mort, Victor Hugo.
 #L'Albatros, Baudelaire.
 #A Returner's Magic Should Be Special, Usonan.
-<pre style="color: red">
-Ces livres sont à lire au moins une fois dans votre vie.
-</pre>
+
 
 
 
