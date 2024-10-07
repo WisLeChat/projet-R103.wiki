@@ -6,7 +6,7 @@
 [https://dictionnaire.lerobert.com/definition/livre définition]: un livre est un texte imprimé reproduit dans un certain nombre d'exemplaires, avec un nombre assez grand de pages.
 
 <br/>
-Les livres existent depuis au moins 5000 ans sous forme de [https://thumbs.dreamstime.com/z/tablette-en-pierre-avec-l-inscription-2915580.jpg 
+:::Les livres existent depuis au moins 5000 ans sous forme de [https://thumbs.dreamstime.com/z/tablette-en-pierre-avec-l-inscription-2915580.jpg 
 tablettes] de pierre, feuilles, etc.
 Actuellement différents types de livres existent : 
 *'''''les romans'''''
@@ -14,7 +14,7 @@ Actuellement différents types de livres existent :
 **d'amour
 **psychologiques
 * '''''Les BD'''''
-**humoristique
+**comics
 **science-fiction
 **manga
 * '''''Les poésies'''''
@@ -27,7 +27,7 @@ Actuellement différents types de livres existent :
 <!-- Name 10 Books-->
 # L'outsider, Stephen KING.
 # La chronique des Bridgerton, Julia Quinn.
-#La nuit où les étoiles se sont éteintes, Nine GORMANE.
+#La nuit où les étoiles se sont éteintes, Nine GORMANE. <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.babelio.com%2Flivres%2FGorman-La-nuit-ou-les-etoiles-se-sont-eteintes%2F1308859&psig=AOvVaw3fRVBYNiqGq7OujBcgY6Ck&ust=1728377428760000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMiupOfx-4gDFQAAAAAdAAAAABAJ">
 #l'étranger, Albert CAMUS.
 #La délicatesse, david foenkinos.
 #[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.fayard.fr%2Flivre%2Flenvol-collector-9782213726564%2F&psig=AOvVaw1Rwh7E9EVARyOEENM9lYsj&ust=1728377249772000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDcrJLx-4gDFQAAAAAdAAAAABAE L'envol, Aurélie Valognes.]
@@ -36,7 +36,8 @@ Actuellement différents types de livres existent :
 #L'Albatros, Baudelaire.
 #A Returner's Magic Should Be Special, Usonan.
 
-
+==Pourquoi lire un roman ?==
+<nowiki> Un roman raconte une histoire (généralement fictive) qui nous permet de nous évader de la réalité. C'est une façon génial de se changer les idées après une longue journée. Par exemple les romans d'amour nous permettent de rêver d'une vie que nous n'aurons surement jamais comme dans les romans "la chronique des Bridgerton" qui fait rêver beaucoup de personnes dans le monde, au point qu'une série a été faite sur ces livres. Les livres de dystopie peuvent nous montrer que notre monde actuel est mieux que ce que l'on pourrait penser.
 
 
 
