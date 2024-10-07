@@ -1,9 +1,45 @@
-livre
-def : texte imprimé reproduit dans un certain nombre d'exemplaires
+='''livres'''=
+----
+
+[https://dictionnaire.lerobert.com/definition/livre définition]: un livre est un texte imprimé reproduit dans un certain nombre d'exemplaires, avec un nombre assez grand de pages.
+
+<br/>
+Les livres existent depuis au moins 5000 ans sous forme de [https://thumbs.dreamstime.com/z/tablette-en-pierre-avec-l-inscription-2915580.jpg 
+tablettes] de pierre, feuilles, etc.
+Actuellement différents types de livres existent : 
+*'''''les romans'''''
+**policers
+**d'amour
+**psychologiques
+* '''''Les BD'''''
+**humoristique
+**science-fiction
+**manga
+* '''''Les poésies'''''
+**[https://www.cnrtl.fr/definition/sonnet#:~:text=masc.-,SONNET%2C%20subst.,ou%20crois%C3%A9es%20(sonnet%20fran%C3%A7ais). sonnet]
+**[https://www.larousse.fr/dictionnaires/francais/chanson/14627#:~:text=Po%C3%A8me%20%C3%A0%20chanter%20compos%C3%A9%20de,par%20un%20leitmotiv%2C%20le%20refrain.&text=2. chanson]
+**[https://dictionnaire.lerobert.com/definition/slam slam]
+====Il y en a pleins d'autres bien évidemment.====
+
+'''10 Exemples de livres :'''
+<!-- Name 10 Books-->
+# L'outsider, Stephen KING.
+# La chronique des Bridgerton, Julia Quinn.
+#La nuit où les étoiles se sont éteintes, Nine GORMANE.
+#l'étranger, Albert CAMUS.
+#La délicatesse, david foenkinos.
+#L'envol, Aurélie Valognes.
+#If he had been with me, Laura Nowlin.
+#Le journal d'un condamné à mort, Victor Hugo.
+#L'Albatros, Baudelaire.
+#A Returner's Magic Should Be Special, Usonan.
+<pre style="color: red">
+Ces livres sont à lire au moins une fois dans votre vie.
+</pre>
 
 
 
 
 
-source : https://dictionnaire.lerobert.com/definition/livre
+
          
