@@ -1,4 +1,4 @@
-='''livres'''=
+=''' les livres'''=
 ----
 
 
@@ -30,13 +30,23 @@ Actuellement différents types de livres existent :
 #La nuit où les étoiles se sont éteintes, Nine GORMANE.
 #l'étranger, Albert CAMUS.
 #La délicatesse, david foenkinos.
-#[https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.fayard.fr%2Flivre%2Flenvol-collector-9782213726564%2F&psig=AOvVaw1Rwh7E9EVARyOEENM9lYsj&ust=1728377249772000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKDcrJLx-4gDFQAAAAAdAAAAABAE L'envol, Aurélie Valognes.]
+#L'envol, Aurélie Valognes.
 #If he had been with me, Laura Nowlin.
 #Le journal d'un condamné à mort, Victor Hugo.
 #L'Albatros, Baudelaire.
 #A Returner's Magic Should Be Special, Usonan.
 
-==Pourquoi lire un roman ?==
+===''Quelques exemples de couvertures de livres''===
+[[https://static.fnac-static.com/multimedia/Images/FR/NR/87/48/ef/15681671/1540-1/tsp20231102073930/L-envol-Collector.jpg]]
+
+[[https://static.fnac-static.com/multimedia/PE/Images/FR/NR/cd/3f/2f/3096525/1507-1/tsp20240813072316/La-delicatee.jpg]]
+
+[[https://static.fnac-static.com/multimedia/Images/FR/NR/da/6c/e8/15232218/1507-1/tsp20230303110340/If-He-Had-Been-with-Me.jpg]]
+
+
+
+
+===''Pourquoi lire un roman ?''===
 Un roman raconte une histoire (généralement fictive) qui nous permet de nous évader de la réalité. C'est une façon génial de se changer les idées après une longue journée. Par exemple les romans d'amour nous permettent de rêver d'une vie que nous n'aurons surement jamais comme dans les romans "la chronique des Bridgerton" qui fait rêver beaucoup de personnes dans le monde, au point qu'une série a été faite sur ces livres. Les livres de dystopie peuvent nous montrer que notre monde actuel est mieux que ce que l'on pourrait penser.
 
 
