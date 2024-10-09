@@ -23,6 +23,8 @@ Actuellement différents types de livres existent :
 *[https://www.larousse.fr/dictionnaires/francais/chanson/14627#:~:text=Po%C3%A8me%20%C3%A0%20chanter%20compos%C3%A9%20de,par%20un%20leitmotiv%2C%20le%20refrain.&text=2. chanson]
 *[https://dictionnaire.lerobert.com/definition/slam slam]
 '''Il y en a pleins d'autres bien évidemment.'''
+
+
 '''10 Exemples de livres :'''
 <!-- Name 10 Books-->
 # L'outsider, Stephen KING.
@@ -47,7 +49,7 @@ Actuellement différents types de livres existent :
 
 
 ===''Pourquoi lire un roman ?''===
-Un roman raconte une histoire (généralement fictive) qui nous permet de nous évader de la réalité. C'est une façon génial de se changer les idées après une longue journée. Par exemple les romans d'amour nous permettent de rêver d'une vie que nous n'aurons surement jamais comme dans les romans "la chronique des Bridgerton" qui fait rêver beaucoup de personnes dans le monde, au point qu'une série a été faite sur ces livres. Les livres de dystopie peuvent nous montrer que notre monde actuel est mieux que ce que l'on pourrait penser.
+Un roman raconte une histoire (généralement fictive) qui nous permet de nous évader de la réalité. C'est une façon géniale de se changer les idées après une longue journée. Par exemple les romans d'amour nous permettent de rêver d'une vie que nous avons peu de chance de vivre comme dans les romans "la chronique des Bridgerton" qui fait rêver beaucoup de personnes dans le monde, au point qu'une série a été faite sur ces livres. Les livres de dystopie peuvent nous montrer que notre monde actuel est mieux que ce que l'on pourrait penser.
 
 
 
